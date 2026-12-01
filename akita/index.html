@@ -234,7 +234,6 @@
   @keyframes tug { 0%, 70%, 100% { transform: rotate(0); } 76% { transform: rotate(-5deg); } 82% { transform: rotate(4deg); } 88% { transform: rotate(-3deg); } 94% { transform: rotate(1deg); } }
   @media (prefers-reduced-motion: reduce) { .bite { animation: none; } }
   .team-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 36px; }
-  .face.mono { background: var(--akita); color: #fffdf8; border: none; font-size: 32px; font-weight: 600; }
   .tcard { background: var(--cream); border-radius: 22px; padding: 30px 32px; }
   .thead { display: flex; gap: 18px; align-items: center; margin-bottom: 22px; }
   .thead .face { width: 72px; height: 72px; flex-shrink: 0; }
@@ -495,7 +494,7 @@
       <div class="team-cards fade">
         <div class="tcard">
           <div class="thead">
-            <div class="face mono" aria-label="Michelle Ekwueme">M</div>
+            <div class="face"><img src="img/michelle.jpg" alt="Michelle Ekwueme"></div>
             <div><h3>Michelle Ekwueme</h3><div class="trole">Co-founder · CEO</div></div>
           </div>
           <ul class="trows">
