@@ -310,6 +310,24 @@
     .page, .brand { display: none; }
     .fade { opacity: 1; transform: none; }
   }
+  .p5b { max-width: 1180px; grid-template-columns: 0.8fr 1.2fr; gap: 40px; }
+  .loop { position: relative; width: 600px; height: 560px; margin: 0 auto; }
+  .loopsvg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .loop .node { position: absolute; width: 200px; background: var(--cream); border: 1.5px solid var(--line); border-radius: 16px; padding: 14px 16px 14px; box-shadow: 0 16px 34px -22px #3a2e2666; transform: translate(-50%, -50%); }
+  .loop .node i { font-style: normal; position: absolute; top: -13px; left: 16px; width: 26px; height: 26px; border-radius: 50%; background: var(--akita); color: #fff; font-family: 'Lora', serif; font-size: 14px; display: grid; place-items: center; }
+  .loop .node h3 { font-size: 21px; line-height: 1.15; margin: 4px 0 4px; }
+  .loop .node p { font-size: 14px; line-height: 1.4; color: var(--soft); }
+  .loop .n1 { left: 300px; top: 100px; }
+  .loop .n2 { left: 460px; top: 378px; }
+  .loop .n3 { left: 140px; top: 378px; }
+  .loop .flow { position: absolute; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--akita-dark); background: var(--paper); padding: 2px 8px; border-radius: 999px; transform: translate(-50%, -50%); white-space: nowrap; }
+  .loop .f1 { left: 520px; top: 185px; }
+  .loop .f2 { left: 300px; top: 500px; }
+  .loop .f3 { left: 82px; top: 185px; }
+  .loop .hub { position: absolute; left: 300px; top: 262px; transform: translate(-50%, -50%); text-align: center; width: 210px; }
+  .loop .hub b { display: block; font-family: 'Lora', serif; font-size: 21px; font-weight: 600; line-height: 1.2; color: var(--ink); }
+  .loop .hub span { display: block; margin-top: 8px; font-size: 13.5px; font-weight: 700; color: var(--sage); }
+  @media (max-width: 900px) { .split.p5b { grid-template-columns: minmax(0, 1fr); } .loop { zoom: .56; } }
 </style>
 </head>
 <body>
@@ -401,7 +419,7 @@
 
   <!-- 5 Policy, adjuster built in -->
   <section class="slide" id="p5">
-    <div class="inner split" style="grid-template-columns:0.9fr 1.1fr">
+    <div class="inner split p5b">
       <div>
         <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg>The product</div>
         <h2 class="fade">One policy.<br>Adjuster built in.</h2>
@@ -412,7 +430,20 @@
         </ol>
         <p class="fade" style="margin-top:22px">Underwritten by a licensed insurance partner.</p>
       </div>
-      <div class="shot fade"><img src="img/adjuster.jpg" alt="Akita adjuster screen: a torn lounge cushion claim marked likely edited"></div>
+      <div class="loop fade">
+        <svg viewBox="0 0 600 560" class="loopsvg" aria-hidden="true">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c4733a"/></marker></defs>
+<circle cx="300" cy="285" r="185" fill="none" stroke="#e2d5c3" stroke-width="1.5" stroke-dasharray="3 6"/>
+<g fill="none" stroke="#c4733a" stroke-width="3" stroke-linecap="round"><path d="M398.0,128.1 A185,185 0 0 1 484.9,291.5" marker-end="url(#ah)"/><path d="M381.1,451.3 A185,185 0 0 1 218.9,451.3" marker-end="url(#ah)"/><path d="M115.1,291.5 A185,185 0 0 1 202.0,128.1" marker-end="url(#ah)"/></g>
+</svg>
+        <div class="node n1"><i>1</i><h3>AI agent</h3><p>Talks to the buyer. Collects photos, video and receipts.</p></div>
+        <div class="node n2"><i>2</i><h3>LLM judge</h3><p>Checks every photo and claim. Holds the fakes.</p></div>
+        <div class="node n3"><i>3</i><h3>Pricing model</h3><p>Prices each seller from real, verified losses.</p></div>
+        <span class="flow f1">evidence</span>
+        <span class="flow f2">verdicts + losses</span>
+        <span class="flow f3">risk per seller</span>
+        <div class="hub"><b>Every claim<br>sharpens the price.</b><span>Data no insurer has.</span></div>
+      </div>
     </div>
   </section>
 
