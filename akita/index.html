@@ -365,7 +365,7 @@
   .rw-card.last { border-color: var(--akita); }
   .rw-card i { font-style: normal; font-size: var(--fs-xs); letter-spacing: .05em; white-space: nowrap; text-transform: uppercase; color: var(--soft); font-weight: 700; }
   .rw-card b { font-family: 'Lora', serif; font-weight: 500; font-size: var(--fs-m); line-height: 1.15; margin-top: 6px; height: 3.45em; color: var(--ink); }
-  @media (max-width: 860px) { .venn { zoom: .45; } .runway { grid-template-columns: 1fr; height: auto; } .rw-arrow { display: none; } .rw-cards { height: 280px; } }
+  @media (max-width: 860px) { .venn { zoom: .45; } .runway { grid-template-columns: minmax(0, 1fr); height: auto; } .rw-arrow { display: none; } .rw-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rw-card { height: auto !important; padding-top: 18px; } .rw-card i { white-space: normal; } .rw-card b { height: auto; } .brand { position: absolute; } .page { display: none; } }
 </style>
 </head>
 <body>
