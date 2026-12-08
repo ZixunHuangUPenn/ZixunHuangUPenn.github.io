@@ -228,8 +228,10 @@ footer{padding:30px 0 50px;text-align:center;font-size:13px;color:var(--muted)}
       <h3>✈️ 抵达 SJO · 住机场旁的 Fairfield</h3>
       <div class="meta">住：Fairfield Inn &amp; Suites San José Airport <span class="tag ok">✅ 已订</span></div>
       <ul>
-        <li>落地 → 入境 + 取行李（旺季按约 1h 算），在机场办好电话卡 / eSIM、换点科朗。</li>
-        <li>坐酒店接驳或 Uber 到 Fairfield（约 5–10 分钟），早点休息。</li>
+        <li><b>13:00</b> American 从费城（PHL）起飞 → <b>~15:40</b> 到迈阿密（MIA），转机约 3h（同一张票，行李直挂 SJO，不用重新托运）。</li>
+        <li>MIA 傍晚起飞 → <b>~21:00</b> 到 SJO（时刻以 AA App 为准）。</li>
+        <li>入境 + 取行李约 1h；晚上机场电话卡柜台可能已关，<b>出发前就装好 eSIM</b>。</li>
+        <li><b>~22:00</b> Uber / 官方橙色出租车到 Fairfield（约 5–10 分钟），睡觉，明早 10:00 取车。</li>
       </ul>
     </div>
   </div>
@@ -418,7 +420,7 @@ footer{padding:30px 0 50px;text-align:center;font-size:13px;color:var(--muted)}
   <div class="card check" id="checklist">
     <label><input type="checkbox" data-k="car"><span>🚗 租车 —— ✅ 已订：Alamo Belén 门店，标准 SUV，12.11 10:00 取车，已含强制第三方责任险</span></label>
     <label><input type="checkbox" data-k="cartime"><span>🕑 联系 Alamo：① 确认 12.11 10:00 取车（从 Fairfield 打车过去）；② 还车时间改成 <b>12.23 傍晚</b>，问清门店 12.23 几点关门；提前还车会不会退钱或改价（按周计价，一般不退）</span></label>
-    <label><input type="checkbox" data-k="csp"><span>💳 打 Chase 电话开 CSP 租车保险证明信（写明 Costa Rica），取车刷 CSP 卡、拒绝 CDW；问清押金冻结金额，留足额度</span></label>
+    <label><input type="checkbox" data-k="csp"><span>💳 Chase CSP 租车保险证明信 —— ✅ 已开；打印 + 存手机，取车刷 CSP 卡、拒绝 CDW；问清押金冻结金额，留足额度</span></label>
     <label><input type="checkbox" data-k="drivers"><span>🪪 另外两位要开车的话，带驾照取车时登记附加司机，问清费用</span></label>
     <label><input type="checkbox" data-k="hertz"><span>❌ 如果 Hertz 也下过单，记得取消</span></label>
     <label><input type="checkbox" data-k="poas"><span>🌋 Poás 火山门票 12.12 08:00 —— ✅ 已订</span></label>
@@ -434,8 +436,9 @@ footer{padding:30px 0 50px;text-align:center;font-size:13px;color:var(--muted)}
     <label><input type="checkbox" data-k="sjhotel"><span>🏨 San José 带车位的 Airbnb 12.11 —— ✅ 已订</span></label>
     <label><input type="checkbox" data-k="entry"><span>🛂 入境要求：护照有效期 + 是否需要签证（持有效美国签证的部分国籍可免签，自行确认）、回程机票证明</span></label>
     <label><input type="checkbox" data-k="ins"><span>🩹 旅行保险 —— ✅ 已买：WorldTrips Atlas International（$100k，$0 免赔），三个人都要有；保险证明 + 紧急电话存手机、打印一份</span></label>
-    <label><input type="checkbox" data-k="esim"><span>📶 eSIM / 流量（Waze 导航必须有网）</span></label>
+    <label><input type="checkbox" data-k="esim"><span>📶 eSIM / 流量：<b>出发前装好</b>（12.10 晚上 ~21:00 才到，机场柜台可能已关；Waze 导航必须有网）</span></label>
     <label><input type="checkbox" data-k="times"><span>⏰ 记下已订项目的开始时间和集合地点：夜游 12.19、滑索 12.20、溪降 12.22</span></label>
+    <label><input type="checkbox" data-k="flight0"><span>✈️ 12.10 AA 费城 13:00 → 迈阿密 → SJO ~21:00 —— ✅ 已订；确认行李直挂 SJO</span></label>
     <label><input type="checkbox" data-k="flight"><span>✈️ 12.24 United SJO 09:40 → SFO → SAN（约 21:00 到）—— ✅ 已订；提前 24h 网上值机；SFO 入境后要重新托运行李、再过安检</span></label>
     <label><input type="checkbox" data-k="poascheck"><span>🌋 出发前一周 + 前一天查 Poás 是否开放（SINAC）</span></label>
   </div>
@@ -523,10 +526,10 @@ footer{padding:30px 0 50px;text-align:center;font-size:13px;color:var(--muted)}
 (function(){
   /* 景点数据：main=true 的按游玩顺序编号；main=false 为备选 */
   var SPOTS=[
-    {id:'sjo',main:true,n:'SJO 胡安·圣玛丽亚国际机场',en:'Juan Santamaría Intl. Airport',day:'12.10 到达 · 12.24 09:40 离境',c:'#6b4fa8',ll:[9.9939,-84.2088],
+    {id:'sjo',main:true,n:'SJO 胡安·圣玛丽亚国际机场',en:'Juan Santamaría Intl. Airport',day:'12.10 ~21:00 到达 · 12.24 09:40 离境',c:'#6b4fa8',ll:[9.9939,-84.2088],
      sum:'哥斯达黎加的主要国际机场，在 Alajuela，离 San José 市中心约 20 km。整趟旅行的起点和终点。',
-     info:[['到达','12.10，入境 + 取行李约 1h，住机场旁 Fairfield'],['取车','12.11 10:00，Alamo Belén 门店，从酒店打车约 10–15 分钟'],['离境','12.24 United 09:40 → SFO → San Diego；06:30 前到机场'],['到市区','开车约 30–40 分钟']],
-     guide:['出关后先买当地电话卡或开好 eSIM，Waze 导航要用。','机场里换汇比例差，少换一点应急即可，大部分地方可刷卡、收美元。','出到达大厅后找 Alamo 的接驳车，不要跟拉客的走。','取车：刷 CSP 卡、拒 CDW、拍车况视频、看车牌尾号（周五限 9、0）。','离境：车 12.23 已还，12.24 坐酒店接驳去机场，起飞前 3h 到。'],
+     info:[['到达','12.10 约 21:00（AA，PHL → MIA → SJO），入境 + 取行李约 1h，住机场旁 Fairfield'],['取车','12.11 10:00，Alamo Belén 门店，从酒店打车约 10–15 分钟'],['离境','12.24 United 09:40 → SFO → San Diego；06:30 前到机场'],['到市区','开车约 30–40 分钟']],
+     guide:['晚上到达，电话卡柜台可能关了：出发前装好 eSIM，Waze 导航要用。','机场里换汇比例差，少换一点应急即可，大部分地方可刷卡、收美元。','出到达大厅后找 Alamo 的接驳车，不要跟拉客的走。','取车：刷 CSP 卡、拒 CDW、拍车况视频、看车牌尾号（周五限 9、0）。','离境：车 12.23 已还，12.24 坐酒店接驳去机场，起飞前 3h 到。'],
      warn:['平安夜前后机场人多，安检排队可能很久。']},
     {id:'mercado',main:true,n:'中央市场',en:'Mercado Central',day:'12.11 下午',c:'#7a6a55',ll:[9.9351,-84.0806],
      sum:'1880 年开业的老市场，迷宫一样的小巷里挤满了小吃摊、咖啡豆、香料和手工艺品，是最接地气的 San José。',
