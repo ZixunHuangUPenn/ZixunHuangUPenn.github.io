@@ -348,31 +348,36 @@
   .loop .hub span { display: block; margin-top: 8px; font-size: var(--fs-xs); font-weight: 700; color: var(--sage); }
   @media (max-width: 900px) { .split.p5b { align-items: start; grid-template-columns: minmax(0, 1fr); } .loop { zoom: .56; } }
   /* Market: TAM / SAM / SOM */
-  .mk { display: grid; grid-template-columns: 1fr 1fr; margin-top: 30px; }
-  .mk-l { padding-right: 48px; border-right: 1.5px solid var(--line); }
-  .mk-r { padding-left: 48px; display: flex; flex-direction: column; }
-  .mk-k { font-size: var(--fs-xs); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--soft); margin-bottom: 18px; }
-  .mk-row { display: grid; grid-template-columns: 220px 1fr; gap: 16px; align-items: center; margin-top: 14px; }
-  .mk-n b { display: block; font-family: var(--serif); font-size: var(--fs-s); font-weight: 600; color: var(--ink); line-height: 1.3; }
-  .mk-n small, .mk-prem small, .mk-x small, .mk-then small { display: block; font-size: var(--fs-xs); color: var(--soft); line-height: 1.4; }
+  .mk { display: grid; grid-template-columns: 1fr 1fr; margin-top: 36px; }
+  .mk-l { padding-right: 40px; border-right: 1.5px solid var(--line); }
+  .mk-r { padding-left: 40px; display: flex; flex-direction: column; }
+  .mk-k { font-size: var(--fs-xs); font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--soft); margin-bottom: 30px; }
+  .mk-row { display: grid; grid-template-columns: 280px 1fr; gap: 14px; align-items: start; }
+  .mk-row + .mk-row { margin-top: 50px; }
+  .mk-prem + .mk-row { margin-top: 40px; }
+  .mk-n b { display: block; white-space: nowrap; font-family: var(--serif); font-size: var(--fs-m); font-weight: 600; color: var(--ink); line-height: 1.2; }
+  .mk-n small, .mk-x small, .mk-then small { display: block; font-size: var(--fs-xs); color: var(--soft); line-height: 1.4; margin-top: 4px; }
   .mk-bar { display: flex; align-items: center; gap: 10px; height: 34px; }
-  .mk-bar i { height: 100%; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end; }
-  .mk-bar em, .mk-bar i em { font-family: var(--sans); font-style: normal; font-size: var(--fs-xs); font-weight: 700; color: var(--ink); }
+  .mk-bar i { height: 100%; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end; flex-shrink: 0; }
+  .mk-bar em, .mk-bar i em { font-family: var(--sans); font-style: normal; font-size: var(--fs-xs); font-weight: 700; color: var(--ink); white-space: nowrap; }
   .mk-bar i em { padding-right: 12px; }
-  .mk-prem { display: flex; align-items: baseline; gap: 14px; margin-top: 8px; padding-bottom: 6px; }
-  .mk-prem span { font-size: var(--fs-xs); font-weight: 700; color: var(--soft); }
-  .mk-prem b { font-family: var(--serif); font-size: var(--fs-m); font-weight: 600; color: var(--ink); }
-  .mk-chart { display: grid; grid-template-columns: 1fr 1fr 1.5fr; gap: 20px; align-items: end; height: 236px; border-bottom: 1.5px solid var(--soft); }
+  .mk-prem { display: flex; align-items: baseline; gap: 12px; margin-top: 14px; }
+  .mk-prem span { font-size: var(--fs-xs); font-weight: 700; color: var(--soft); width: 34px; }
+  .mk-prem b { font-family: var(--serif); font-size: var(--fs-m); font-weight: 600; color: var(--ink); min-width: 120px; }
+  .mk-prem small { font-size: var(--fs-xs); color: var(--soft); }
+  .mk-chart { display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 36px; align-items: end; height: 300px; border-bottom: 1.5px solid var(--soft); }
   .mk-col { height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
-  .mk-col span { font-size: var(--fs-xs); font-weight: 700; color: var(--soft); }
-  .mk-col b { font-family: var(--serif); font-size: var(--fs-m); font-weight: 600; margin: 2px 0 8px; }
+  .mk-col span { font-size: var(--fs-xs); font-weight: 700; color: var(--soft); margin-bottom: 4px; }
+  .mk-col b { font-family: var(--serif); font-size: var(--fs-m); font-weight: 600; white-space: nowrap; line-height: 1.2; margin-bottom: 10px; }
   .mk-col i { width: 100%; border-radius: 6px 6px 0 0; }
-  .mk-then { height: 206px; border: 2px dashed var(--akita); border-bottom: none; border-radius: 10px 10px 0 0; background: var(--cream); padding: 14px 16px; display: flex; flex-direction: column; justify-content: space-between; }
+  .mk-then { height: 255px; border: 2px dashed var(--akita); border-bottom: none; border-radius: 10px 10px 0 0; background: var(--cream); padding: 20px 20px; display: flex; flex-direction: column; justify-content: space-between; }
   .mk-then b { display: block; font-size: var(--fs-s); font-weight: 700; color: var(--akita); line-height: 1.3; }
-  .mk-x { display: grid; grid-template-columns: 1fr 1fr 1.5fr; gap: 20px; text-align: center; margin-top: 10px; }
-  .mk-x b { font-size: var(--fs-s); font-weight: 700; color: var(--ink); }
+  .mk-x { display: grid; grid-template-columns: 1fr 1fr 1.6fr; gap: 36px; text-align: center; margin-top: 12px; }
+  .mk-x b { font-size: var(--fs-s); font-weight: 700; color: var(--ink); white-space: nowrap; }
   .mk-src { margin-top: 26px; font-size: var(--fs-xs); color: #a8998b; line-height: 1.5; }
-  @media (max-width: 860px) { .mk { grid-template-columns: minmax(0, 1fr); gap: 36px; } .mk-l { padding-right: 0; border-right: none; } .mk-r { padding-left: 0; } .mk-row { grid-template-columns: 150px 1fr; } }
+  .mk-src span { display: block; }
+  .mk-src span:last-child { text-align: right; margin-top: 4px; }
+  @media (max-width: 860px) { .mk { grid-template-columns: minmax(0, 1fr); gap: 36px; } .mk-l { padding-right: 0; border-right: none; } .mk-r { padding-left: 0; } .mk-row { grid-template-columns: 150px 1fr; } .mk-n b { white-space: normal; } .mk-src { display: block; } }
   /* Why us: Venn */
   .venn { position: relative; width: 760px; height: 430px; margin: 44px auto 0; }
   .venn svg { position: absolute; inset: 0; width: 760px; height: 430px; }
@@ -499,8 +504,8 @@
         <div class="mk-r">
           <div class="mk-k" data-zh="我们的路径">Our path</div>
           <div class="mk-chart">
-            <div class="mk-col"><b class="accent" data-zh="30 万美元">$0.3M</b><i style="height:16px;background:#dcae8e"></i></div>
-            <div class="mk-col"><span>SOM</span><b class="accent" data-zh="310 万美元">$3.1M</b><i style="height:170px;background:var(--akita)"></i></div>
+            <div class="mk-col"><b class="accent" data-zh="30 万美元">$0.3M</b><i style="height:18px;background:#dcae8e"></i></div>
+            <div class="mk-col"><span>SOM</span><b class="accent" data-zh="310 万美元">$3.1M</b><i style="height:180px;background:var(--akita)"></i></div>
             <div class="mk-then">
               <p><b data-zh="+ 平台卖家">+ Marketplaces</b><small data-zh="亚马逊卖家 3000 亿美元">$300B Amazon sellers</small></p>
               <p><b data-zh="+ 全球">+ Global</b><small data-zh="光 Shopify 就 3780 亿美元">$378B on Shopify alone</small></p>
@@ -514,7 +519,7 @@
           </div>
         </div>
       </div>
-      <p class="mk-src fade"><span data-zh="保费 = 销售额 × 0.315%，卖家平均年销售额 200 万美元。左右两边的柱子各自按比例画。">Premium = sales × 0.315%, avg. seller $2M a year. Bars to scale within each side.</span><br><span data-zh="来源：US Census、eMarketer、Marketplace Pulse、Shopify 2025 财年、NRF、Appriss Retail。">Sources: US Census, eMarketer, Marketplace Pulse, Shopify FY2025, NRF, Appriss Retail.</span></p>
+      <p class="mk-src fade"><span data-zh="保费 = 销售额 × 0.315%，卖家平均年销售额 200 万美元。左右两边的柱子各自按比例画。">Premium = sales × 0.315%, avg. seller $2M a year. Bars to scale within each side.</span><span data-zh="来源：US Census、eMarketer、Marketplace Pulse、Shopify 2025 财年、NRF、Appriss Retail。">Sources: US Census, eMarketer, Marketplace Pulse, Shopify FY2025, NRF, Appriss Retail.</span></p>
     </div>
   </section>
 
