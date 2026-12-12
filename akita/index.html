@@ -347,6 +347,32 @@
   .loop .hub b { display: block; font-family: var(--serif); font-size: var(--fs-m); font-weight: 600; line-height: 1.2; color: var(--ink); }
   .loop .hub span { display: block; margin-top: 8px; font-size: var(--fs-xs); font-weight: 700; color: var(--sage); }
   @media (max-width: 900px) { .split.p5b { align-items: start; grid-template-columns: minmax(0, 1fr); } .loop { zoom: .56; } }
+  /* Market: TAM / SAM / SOM */
+  .mk { display: grid; grid-template-columns: 1fr 1fr; margin-top: 30px; }
+  .mk-l { padding-right: 48px; border-right: 1.5px solid var(--line); }
+  .mk-r { padding-left: 48px; display: flex; flex-direction: column; }
+  .mk-k { font-size: var(--fs-xs); font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--soft); margin-bottom: 18px; }
+  .mk-row { display: grid; grid-template-columns: 220px 1fr; gap: 16px; align-items: center; margin-top: 14px; }
+  .mk-n b { display: block; font-family: var(--serif); font-size: var(--fs-s); font-weight: 600; color: var(--ink); line-height: 1.3; }
+  .mk-n small, .mk-prem small, .mk-x small, .mk-then small { display: block; font-size: var(--fs-xs); color: var(--soft); line-height: 1.4; }
+  .mk-bar { display: flex; align-items: center; gap: 10px; height: 34px; }
+  .mk-bar i { height: 100%; border-radius: 8px; display: flex; align-items: center; justify-content: flex-end; }
+  .mk-bar em, .mk-bar i em { font-family: var(--sans); font-style: normal; font-size: var(--fs-xs); font-weight: 700; color: var(--ink); }
+  .mk-bar i em { padding-right: 12px; }
+  .mk-prem { display: flex; align-items: baseline; gap: 14px; margin-top: 8px; padding-bottom: 6px; }
+  .mk-prem span { font-size: var(--fs-xs); font-weight: 700; color: var(--soft); }
+  .mk-prem b { font-family: var(--serif); font-size: var(--fs-m); font-weight: 600; color: var(--ink); }
+  .mk-chart { display: grid; grid-template-columns: 1fr 1fr 1.5fr; gap: 20px; align-items: end; height: 236px; border-bottom: 1.5px solid var(--soft); }
+  .mk-col { height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+  .mk-col span { font-size: var(--fs-xs); font-weight: 700; color: var(--soft); }
+  .mk-col b { font-family: var(--serif); font-size: var(--fs-m); font-weight: 600; margin: 2px 0 8px; }
+  .mk-col i { width: 100%; border-radius: 6px 6px 0 0; }
+  .mk-then { height: 206px; border: 2px dashed var(--akita); border-bottom: none; border-radius: 10px 10px 0 0; background: var(--cream); padding: 14px 16px; display: flex; flex-direction: column; justify-content: space-between; }
+  .mk-then b { display: block; font-size: var(--fs-s); font-weight: 700; color: var(--akita); line-height: 1.3; }
+  .mk-x { display: grid; grid-template-columns: 1fr 1fr 1.5fr; gap: 20px; text-align: center; margin-top: 10px; }
+  .mk-x b { font-size: var(--fs-s); font-weight: 700; color: var(--ink); }
+  .mk-src { margin-top: 26px; font-size: var(--fs-xs); color: #a8998b; line-height: 1.5; }
+  @media (max-width: 860px) { .mk { grid-template-columns: minmax(0, 1fr); gap: 36px; } .mk-l { padding-right: 0; border-right: none; } .mk-r { padding-left: 0; } .mk-row { grid-template-columns: 150px 1fr; } }
   /* Why us: Venn */
   .venn { position: relative; width: 760px; height: 430px; margin: 44px auto 0; }
   .venn svg { position: absolute; inset: 0; width: 760px; height: 430px; }
@@ -447,24 +473,48 @@
     </div>
   </section>
 
-  <!-- 4 Cyber comparison -->
+  <!-- 4 Market: TAM / SAM / SOM -->
   <section class="slide" id="p4">
     <div class="inner">
       <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="市场">Market</span></div>
-      <h2 class="fade" data-zh="这块损失，<br>跟整个网络安全保险一样大。">A loss as big as cyber insurance.</h2>
-      <div class="bars fade" style="margin-top:34px">
-        <div class="bar-row">
-          <div class="bar-head"><span data-zh="2025 年全球网络安全保险保费">Cyber insurance premiums, 2025</span><b data-zh="163 亿美元">$16.3B</b></div>
-          <div class="track"><div class="fill cyber" style="width:51%"></div></div>
-          <span class="src">Munich Re</span>
+      <h2 class="fade" style="max-width:none" data-zh="卖家每年被退货欺诈骗走 330 亿美元。<br><span class='accent'>我们来保。</span>">Sellers lose $33B a year to return fraud.<br><span class="accent">We insure it.</span></h2>
+      <div class="mk fade">
+        <div class="mk-l">
+          <div class="mk-k" data-zh="市场规模">The market</div>
+          <div class="mk-row">
+            <div class="mk-n"><b data-zh="美国线上销售额">US online sales</b></div>
+            <div class="mk-bar"><i style="width:100%;background:#ead3bd"><em data-zh="1.2 万亿美元">$1.2T</em></i></div>
+          </div>
+          <div class="mk-prem"><span>TAM</span><b data-zh="38 亿美元">$3.8B</b><small data-zh="年保费">annual premium</small></div>
+          <div class="mk-row">
+            <div class="mk-n"><b data-zh="独立站">Independent web stores</b><small data-zh="卖家自己决定退不退款">Seller decides the refund</small></div>
+            <div class="mk-bar"><i style="width:20%;background:#dfb596"></i><em data-zh="2400 亿美元">$240B</em></div>
+          </div>
+          <div class="mk-row">
+            <div class="mk-n"><b data-zh="中型卖家">Mid-size sellers</b><small data-zh="年销售额 25 万–5000 万美元">$250K–$50M yearly sales</small></div>
+            <div class="mk-bar"><i style="width:7%;background:#d4946a"></i><em data-zh="840 亿美元">$84B</em></div>
+          </div>
+          <div class="mk-prem"><span>SAM</span><b data-zh="2.64 亿美元">$264M</b><small data-zh="年保费">annual premium</small></div>
         </div>
-        <div class="bar-row">
-          <div class="bar-head"><span data-zh="每年的假退款损失">Fake refund claims, every year</span><b class="accent" data-zh="160–320 亿美元">$16–32B</b></div>
-          <div class="track range"><div class="fill fake" style="width:50%"></div></div>
-          <span class="src" data-zh="我们的估算。这笔钱现在全是卖家自己扛。">Our estimate. Carried by sellers.</span>
+        <div class="mk-r">
+          <div class="mk-k" data-zh="我们的路径">Our path</div>
+          <div class="mk-chart">
+            <div class="mk-col"><b class="accent" data-zh="30 万美元">$0.3M</b><i style="height:16px;background:#dcae8e"></i></div>
+            <div class="mk-col"><span>SOM</span><b class="accent" data-zh="310 万美元">$3.1M</b><i style="height:170px;background:var(--akita)"></i></div>
+            <div class="mk-then">
+              <p><b data-zh="+ 平台卖家">+ Marketplaces</b><small data-zh="亚马逊卖家 3000 亿美元">$300B Amazon sellers</small></p>
+              <p><b data-zh="+ 全球">+ Global</b><small data-zh="光 Shopify 就 3780 亿美元">$378B on Shopify alone</small></p>
+              <p><b data-zh="+ 每个卖家多卖">+ More per seller</b><small data-zh="手续费、风控、资金沉淀">fees, risk, float</small></p>
+            </div>
+          </div>
+          <div class="mk-x">
+            <div><b data-zh="第 1 年">Year 1</b><small data-zh="50 个卖家">50 sellers</small></div>
+            <div><b data-zh="第 3 年">Year 3</b><small data-zh="500 个卖家">500 sellers</small></div>
+            <div><b data-zh="之后">Then</b></div>
+          </div>
         </div>
       </div>
-      <p class="note fade" style="margin-top:34px" data-zh="这里面有多少是 AI 做的假，目前没人公布过。<b>这份数据，我们正在攒。</b>">Nobody publishes how much of it is AI-made. <b>We are collecting that data.</b></p>
+      <p class="mk-src fade"><span data-zh="保费 = 销售额 × 0.315%，卖家平均年销售额 200 万美元。左右两边的柱子各自按比例画。">Premium = sales × 0.315%, avg. seller $2M a year. Bars to scale within each side.</span><br><span data-zh="来源：US Census、eMarketer、Marketplace Pulse、Shopify 2025 财年、NRF、Appriss Retail。">Sources: US Census, eMarketer, Marketplace Pulse, Shopify FY2025, NRF, Appriss Retail.</span></p>
     </div>
   </section>
 
