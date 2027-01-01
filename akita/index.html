@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Akita · Insurance against acts of AI</title>
-<meta name="description" content="Akita insures online sellers against fake refund claims. Our AI adjuster checks every claim before the refund, and the policy covers the ones that get through.">
+<meta name="description" content="Akita is building AI-native insurance for traditional businesses, against losses from AI fraud and attacks. An AI agent built into the policy helps stop fakes first.">
 <meta property="og:title" content="Akita · Insurance against acts of AI">
-<meta property="og:description" content="Cover for online sellers against fake refund claims.">
+<meta property="og:description" content="AI-native insurance for traditional businesses.">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Mulish:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -409,6 +409,45 @@
   .rw-card i { font-style: normal; font-size: var(--fs-xs); letter-spacing: .05em; white-space: nowrap; text-transform: uppercase; color: var(--soft); font-weight: 700; }
   .rw-card b { font-family: var(--serif); font-weight: 500; font-size: var(--fs-m); line-height: 1.15; margin-top: 6px; height: 3.45em; color: var(--ink); }
   @media (max-width: 860px) { .venn { zoom: .45; } .runway { grid-template-columns: minmax(0, 1fr); height: auto; } .rw-arrow { display: none; } .rw-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } .rw-card { height: auto !important; padding-top: 18px; } .rw-card i { white-space: normal; } .rw-card b { height: auto; } .brand { position: absolute; } .lang { position: absolute; right: 18px; } .page { display: none; } }
+
+  /* AI-native insurance: product, traction, plan */
+  .combo { display: grid; grid-template-columns: 430px 40px 1fr; gap: 26px; align-items: center; margin-top: 34px; }
+  .plus { font-family: var(--serif); font-size: var(--fs-l); color: var(--akita); text-align: center; }
+  .agentbox { background: var(--cream); border: 1.5px solid var(--line); border-radius: 22px; padding: 30px 34px; }
+  .tagreq { display: inline-block; background: var(--akita); color: #fff; font-size: var(--fs-xs); font-weight: 800; letter-spacing: .08em; border-radius: 999px; padding: 3px 14px; }
+  .agentbox h3 { margin: 16px 0 0; }
+  .agentbox .covered { margin-top: 14px; }
+  .agentbox .covered li { color: var(--ink); }
+  .agentbox .like { margin-top: 16px; padding-top: 18px; border-top: 1.5px solid var(--line); font-family: var(--serif); font-size: var(--fs-m); font-weight: 600; line-height: 1.35; color: var(--akita-dark); }
+  .tr4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 44px; }
+  .tr4 b { display: block; font-family: var(--serif); font-weight: 600; font-size: var(--fs-l); color: var(--akita); line-height: 1; margin-bottom: 12px; }
+  .tr4 p { color: var(--ink); }
+  .nx3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .nx { background: var(--cream); border: 1.5px dashed #ccb498; border-radius: 18px; padding: 24px 26px; }
+  .phs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 34px; }
+  .ph { background: var(--cream); border: 1.5px solid var(--line); border-radius: 20px; padding: 24px 26px; }
+  .ph > i { font-style: normal; font-size: var(--fs-xs); font-weight: 800; letter-spacing: .12em; color: var(--akita); }
+  .ph ul { list-style: none; margin-top: 10px; }
+  .ph li { border-top: 1px solid var(--line); padding: 10px 0; min-height: 62px; }
+  .ph small { display: block; font-size: var(--fs-xs); color: var(--soft); }
+  .ph li span { display: block; color: var(--ink); line-height: 1.4; }
+  .ph3 { background: var(--akita); border-color: var(--akita); }
+  .ph3 > i, .ph3 h3, .ph3 small, .ph3 li span { color: #fff; }
+  .ph3 li { border-color: #ffffff59; }
+  .prec { display: grid; grid-template-columns: auto auto auto; justify-content: space-between; gap: 24px; margin-top: 24px; font-size: var(--fs-xs); color: var(--ink); }
+  .prec b { color: var(--akita-dark); }
+  .loop .hub { width: 236px; }
+  .rw-stats.two2 { grid-template-columns: 1fr 1fr; }
+  .foot-note.setup { text-align: left; margin-top: 18px; padding: 0 6px; }
+  @media (max-width: 860px) {
+    .combo, .nx3, .phs, .prec { grid-template-columns: minmax(0, 1fr); }
+    .tr4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .agentbox { padding: 24px 22px; }
+    .tagreq { border-radius: 14px; }
+    .ph li { min-height: 0; }
+    .rw-hero .rw-stats { margin-top: 20px; }
+    .prec { gap: 10px; }
+  }
 </style>
 </head>
 <body>
@@ -436,7 +475,7 @@
     <div class="inner cover-grid">
       <div>
         <h1 class="fade" style="font-size:var(--fs-xl);line-height:1.05" data-zh="AI 闯的祸，<br>我们来<span style='color:#b3533e'>保</span>">Insurance against<br><span style="white-space:nowrap">acts of <span style="color:#b3533e">AI</span></span></h1>
-        <p class="sub fade" data-zh="网店卖家被人拿 AI 假图骗了退款，这笔钱我们赔。">Cover for online sellers against fake refund claims.</p>
+        <p class="sub fade" data-zh="AI 原生保险，专保传统企业被人拿 AI 造假、攻击造成的损失。">AI-native insurance for traditional businesses, for when AI is used against them.</p>
         <p class="small fade"><b class="co"><img src="img/akita-head.png" alt="">Akita</b><span data-zh="纽约 · 2026 年成立">New York · Founded 2026</span></p>
       </div>
       <img class="dog hug fade" src="img/akita-bone.webp" data-zh-alt="一只秋田犬抱着写有 acts of AI 的骨头" alt="An Akita sitting and hugging a bone that says acts of AI">
@@ -472,17 +511,136 @@
         <div class="facts">
           <div><b>87%</b><p data-zh="我们聊过的 137 个卖家里，这么多人明知退款可能是假的，最后还是退了">of the 137 sellers we interviewed refund claims they suspect are fake</p><small data-zh="来源：我们的卖家访谈，2026">Our interviews, 2026</small></div>
           <div><b data-zh="1/4">1 in 4</b><p data-zh="退出去的钱里，有四分之一是被恶意薅走的">refund dollars claimed is abusive</p><small><a href="https://www.businesswire.com/news/home/20260112619982/en/Riskified-Analysis-Reveals-1-in-4-Refund-Dollars-Is-Abusive-Introduces-Dynamic-Returns-a-New-Policy-Protect-Feature-to-Safeguard-Revenue-While-Increasing-Customer-Satisfaction" target="_blank" rel="noopener"><span data-zh="Riskified，基于 100 多万笔退款申请">Riskified, over 1M claims</span></a></small></div>
-          <div><b data-zh="160 亿美元+">$16B+</b><p data-zh="全球卖家每年被假退款骗走的钱">lost to fake refund claims every year, worldwide</p><small data-zh="我们根据 <a href='https://www.emarketer.com/content/ecommerce-account-more-than-20--of-worldwide-retail-sales-despite-slowdown' target='_blank' rel='noopener'>eMarketer</a> 和 Riskified 的数据估算">Our estimate from <a href="https://www.emarketer.com/content/ecommerce-account-more-than-20--of-worldwide-retail-sales-despite-slowdown" target="_blank" rel="noopener">eMarketer</a> and Riskified figures</small></div>
+          <div><b data-zh="8.93 亿美元">$893M</b><p data-zh="2025 年美国人向 FBI 报案的 AI 诈骗损失">lost to AI-related scams reported to the FBI in 2025</p><small data-zh="FBI IC3 2025 年报，包含个人和企业">FBI IC3 2025 report, people and businesses</small></div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 4 Market: TAM / SAM / SOM -->
+  <!-- 4 Product: policy + built-in agent -->
   <section class="slide" id="p4">
     <div class="inner">
-      <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="市场">Market</span></div>
-      <h2 class="fade" style="max-width:none" data-zh="卖家每年被退货欺诈骗走 330 亿美元。<br><span class='accent'>我们来保。</span>">Sellers lose $33B a year to return fraud.<br><span class="accent">We insure it.</span></h2>
+      <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="产品">The product</span></div>
+      <h2 class="fade" style="max-width:none" data-zh="一般的保险，等出事了才管用。<br><span class='accent'>我们的保险，先帮你不出事。</span>">Most insurance waits for the loss.<br><span class="accent">Ours helps you avoid it.</span></h2>
+      <div class="combo fade">
+        <div class="policy fade">
+        <div class="in">
+          <svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="#fbf4ea" stroke="#c4733a" stroke-width="3"/><image href="img/akita-head.png" x="16" y="14" width="88" height="88"/></svg>
+          <div class="org">AKITA</div>
+          <h3 data-zh="保险单">Policy of Insurance</h3>
+          <div class="against" data-zh="专保 AI 闯的祸">against Acts of AI</div>
+          <div class="ln"><span data-zh="被保险人">The insured</span><i></i><b data-zh="你的公司">Your business</b></div>
+          <div class="ln"><span data-zh="保险责任">The peril</span><i></i><b data-zh="拿 AI 伪造的证据来要的退款">AI-faked refund claims</b></div>
+          <div class="ln"><span data-zh="保险金额">Sum insured</span><i></i><b data-zh="你已经退出去的钱">The refund you paid</b></div>
+          <div class="signrow"><span class="stamp" data-zh="样本">SPECIMEN</span>
+          <svg class="sig" viewBox="0 0 120 30" aria-hidden="true"><path d="M4 22 C30 12 60 10 92 14 C104 16 110 22 102 25 C94 28 92 18 104 14 C110 12 114 12 116 13" stroke="#b3533e" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></div>
+          <div class="foot">
+            <div><b data-zh="承保方">Underwriter</b><span data-zh="持牌保险公司，待定">Licensed insurer, to be confirmed</span></div>
+            <div><b data-zh="承保条件">Condition of cover</b><span data-zh="每笔售后先过 agent">Every refund claim goes through the agent</span></div>
+          </div>
+          <div class="no" data-zh="保单号 AKT 000 001">No. AKT 000 001</div>
+        </div>
+      </div>
+        <div class="plus">+</div>
+        <div>
+        <div class="agentbox">
+          <span class="tagreq" data-zh="投保必须使用">BUILT IN, AND REQUIRED FOR COVERAGE</span>
+          <h3 data-zh="替你看家的 AI agent">An AI agent on guard</h3>
+          <p data-zh="就像给店铺投保，保险公司会要求先装防盗报警器。">Like an insurer asking a shop to fit a burglar alarm.</p>
+          <ul class="covered">
+            <li><span class="ic">✓</span><span data-zh="找买家要齐照片、视频和单据">Collects photos, video and receipts from the buyer</span></li>
+            <li><span class="ic">✓</span><span data-zh="退款之前，每张照片都查是不是 AI 做的">Checks every photo for AI fakes before you refund</span></li>
+            <li><span class="ic">✓</span><span data-zh="可疑的先扣下，由你的团队拍板">Holds suspicious claims for your team to decide</span></li>
+          </ul>
+          <p class="like" data-zh="agent 先查。假的万一漏过去，保单照赔。">The agent checks first.<br>If a fake slips through, the policy pays.</p>
+        </div>
+        <p class="foot-note setup fade" data-zh="保单还在筹备，目前没有开售。会由持牌保险公司承保，最终条款以保险公司确定的为准。">The policy is in preparation and not on sale yet. A licensed insurer will underwrite it, and final terms will be set with that insurer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 Why it can cost less: loop -->
+  <section class="slide" id="p5">
+    <div class="inner split p5b">
+      <div>
+        <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="为什么能更便宜">Why it can cost less</span></div>
+        <h2 class="fade" style="max-width:none" data-zh="出事更少，<br><span class='accent'>保费更低。</span>">Fewer losses.<br><span class="accent">A better price.</span></h2>
+        <ol class="steps3 fade">
+          <li><span>1</span><span data-zh="要投保，每笔售后申请都得走我们的 agent。">To be covered, a business runs every refund claim through our agent.</span></li>
+          <li><span>2</span><span data-zh="钱还没退出去，假的就先拦下来。">The agent stops fakes before the money leaves.</span></li>
+          <li><span>3</span><span data-zh="假的万一漏过去，保单照赔。">If a fake slips through, the policy pays.</span></li>
+        </ol>
+        <p class="fade" style="margin-top:22px" data-zh="要赔的少了，保费就有空间降下来，这是我们的目标。">Fewer losses to pay for leaves room for a lower premium. That is our goal.</p>
+      </div>
+      <div class="loop fade">
+        <svg viewBox="0 0 600 560" class="loopsvg" aria-hidden="true">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c4733a"/></marker></defs>
+<circle cx="300" cy="285" r="185" fill="none" stroke="#e2d5c3" stroke-width="1.5" stroke-dasharray="3 6"/>
+<g fill="none" stroke="#c4733a" stroke-width="3" stroke-linecap="round"><path d="M398.0,128.1 A185,185 0 0 1 484.9,291.5" marker-end="url(#ah)"/><path d="M381.1,451.3 A185,185 0 0 1 218.9,451.3" marker-end="url(#ah)"/><path d="M115.1,291.5 A185,185 0 0 1 202.0,128.1" marker-end="url(#ah)"/></g>
+</svg>
+        <div class="node n1"><i>1</i><h3 data-zh="agent 先查">Agent checks</h3><p data-zh="每张照片、每笔申请，退款前都过一遍。">Every photo and claim, before any refund.</p></div>
+        <div class="node n2"><i>2</i><h3 data-zh="损失变少">Fewer losses</h3><p data-zh="漏过去的假单少了，客户亏的钱也就少了。">Fewer fakes get through, so customers lose less.</p></div>
+        <div class="node n3"><i>3</i><h3 data-zh="定价更准">Sharper price</h3><p data-zh="按每家企业真实、核实过的损失来定价。">Each business is priced on its real, verified losses.</p></div>
+        <span class="flow f1" data-zh="拦下假单">fakes stopped</span>
+        <span class="flow f2" data-zh="真实损失数据">real loss data</span>
+        <span class="flow f3" data-zh="保费更低">lower premium</span>
+        <div class="hub"><b data-zh="每多一笔理赔，<br>价格就更准一点。">Every claim<br>sharpens the price.</b><span data-zh="这份数据，保险公司手里没有。">Data no insurer has.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6 Why us: Venn -->
+  <section class="slide" id="p6">
+    <div class="inner">
+      <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="为什么是我们">Why us</span></div>
+      <h2 class="fade" style="max-width:none" data-zh="保损失，<br><span class='accent'>也帮你少出事。</span>">Insure the loss,<br><span class="accent">and help stop it happening.</span></h2>
+      <div class="venn fade">
+        <svg viewBox="0 0 760 430" aria-hidden="true">
+          <circle cx="270" cy="230" r="190" fill="#e6dccd" stroke="#8a776a" stroke-width="1.5"/>
+          <circle cx="490" cy="230" r="190" fill="#6f8f6322" stroke="#6f8f63" stroke-width="1.5"/>
+          <clipPath id="vclip"><circle cx="270" cy="230" r="190"/></clipPath>
+          <circle cx="490" cy="230" r="190" fill="#c4733a55" clip-path="url(#vclip)"/>
+          <path d="M380,75 A190,190 0 0 1 380,385 A190,190 0 0 1 380,75 Z" fill="none" stroke="#b3533e" stroke-width="2"/>
+        </svg>
+        <div class="vt vh" style="left:270px;top:0" data-zh="拦住造假">Stops the fake</div>
+        <div class="vt vh" style="left:490px;top:0" data-zh="赔偿损失">Pays the loss</div>
+        <div class="vt" style="left:175px;top:180px"><b>Signifyd</b><span data-zh="查买家">the buyer</span></div>
+        <div class="vt" style="left:175px;top:270px"><b>Ravelin</b><span data-zh="查交易">the transaction</span></div>
+        <div class="vt va" style="left:380px;top:232px"><b>Akita</b><span data-zh="保 AI 欺诈<br>自带防骗 agent">insures AI fraud<br>with a built-in agent</span><small data-zh="保单筹备中">policy planned</small></div>
+        <div class="vt" style="left:590px;top:140px"><b>Armilla</b><span data-zh="AI 出错">AI mistakes</span></div>
+        <div class="vt" style="left:590px;top:230px"><b>Munich Re</b><span data-zh="AI 出错">AI mistakes</span></div>
+        <div class="vt" style="left:590px;top:320px"><b>Corgi</b><span data-zh="AI 责任险">AI liability</span></div>
+      </div>
+      <p class="foot-note fade" data-zh="在 AI 伪造退款这件事上，我们没找到第二家两头都做的公司。各家的位置按它们官网上的介绍来标。">No company we found does both for AI-faked refund claims. Placed from each company's own pages.</p>
+    </div>
+  </section>
+
+  <!-- 7 Traction -->
+  <section class="slide" id="p7">
+    <div class="inner">
+      <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="进展">Traction</span></div>
+      <h2 class="fade" style="max-width:none" data-zh="agent 已经在干活了，<br><span class='accent'>它攒的数据，用来给保险定价。</span>">The agent is already at work.<br><span class="accent">Its data will price the policy.</span></h2>
+      <div class="tr4 fade">
+        <div><b data-zh="137">137</b><p data-zh="个卖家聊过">sellers interviewed</p></div>
+        <div><b data-zh="64">64</b><p data-zh="笔售后申请，帮 3 个客户审过">refund claims checked for 3 customers</p></div>
+        <div><b data-zh="5">5</b><p data-zh="笔假申请被抓出来">fakes caught</p></div>
+        <div><b data-zh="$2,643">$2,643</b><p data-zh="最大的一笔假单，一张沙发">largest fake, a sofa</p></div>
+      </div>
+      <div class="rw-cap fade" style="margin-top:56px" data-zh="接下来要从真实客户身上攒的数据">What we learn from every customer next</div>
+      <div class="nx3 fade">
+        <div class="nx"><h3 data-zh="欺诈率">Fraud rate</h3><p data-zh="一百笔申请里有几笔是假的">How many claims are fake</p></div>
+        <div class="nx"><h3 data-zh="单笔损失">Loss size</h3><p data-zh="一笔假单让企业亏多少">What one fake costs the business</p></div>
+        <div class="nx"><h3 data-zh="漏判率">Miss rate</h3><p data-zh="有多少假单没被拦住">How many fakes still get through</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8 Market: TAM / SAM / SOM -->
+  <section class="slide" id="p8">
+    <div class="inner">
+      <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="市场 · 第一个险种">Market for our first policy</span></div>
+      <h2 class="fade" style="max-width:none" data-zh="卖家每年被退货欺诈骗走 330 亿美元。<br><span class='accent'>我们的第一个险种，就从这里做起。</span>">Sellers lose $33B a year to return fraud.<br><span class="accent">Our first policy starts here.</span></h2>
       <div class="mk fade">
         <div class="mk-l">
           <div class="mk-k" data-zh="市场规模">The market</div>
@@ -509,7 +667,7 @@
             <div class="mk-then">
               <p><b data-zh="+ 平台卖家">+ Marketplaces</b><small data-zh="亚马逊卖家 3000 亿美元">$300B Amazon sellers</small></p>
               <p><b data-zh="+ 全球">+ Global</b><small data-zh="光 Shopify 就 3780 亿美元">$378B on Shopify alone</small></p>
-              <p><b data-zh="+ 每个卖家多卖">+ More per seller</b><small data-zh="手续费、风控、资金沉淀">fees, risk, float</small></p>
+              <p><b data-zh="+ 更多险种">+ More policies</b><small data-zh="保更多种 AI 攻击">for other AI attacks</small></p>
             </div>
           </div>
           <div class="mk-x">
@@ -523,129 +681,49 @@
     </div>
   </section>
 
-  <!-- 5 Policy, adjuster built in -->
-  <section class="slide" id="p5">
-    <div class="inner split p5b">
-      <div>
-        <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="产品">The product</span></div>
-        <h2 class="fade" data-zh="一份保单，<br>自带理赔员。">One policy.<br>Adjuster built in.</h2>
-        <ol class="steps3 fade">
-          <li><span>1</span><span data-zh="你只交一份保费。">You pay one premium.</span></li>
-          <li><span>2</span><span data-zh="每笔钱退出去之前，我们的 AI 理赔员先把申请查一遍。">Our AI adjuster checks every claim before the refund.</span></li>
-          <li><span>3</span><span data-zh="假的万一漏过去让你亏了钱，保险来赔。">If a fake still costs you, the policy pays.</span></li>
-        </ol>
-        <p class="fade" style="margin-top:22px" data-zh="由持牌保险公司承保。">Underwritten by a licensed insurance partner.</p>
-      </div>
-      <div class="loop fade">
-        <svg viewBox="0 0 600 560" class="loopsvg" aria-hidden="true">
-<defs><marker id="ah" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c4733a"/></marker></defs>
-<circle cx="300" cy="285" r="185" fill="none" stroke="#e2d5c3" stroke-width="1.5" stroke-dasharray="3 6"/>
-<g fill="none" stroke="#c4733a" stroke-width="3" stroke-linecap="round"><path d="M398.0,128.1 A185,185 0 0 1 484.9,291.5" marker-end="url(#ah)"/><path d="M381.1,451.3 A185,185 0 0 1 218.9,451.3" marker-end="url(#ah)"/><path d="M115.1,291.5 A185,185 0 0 1 202.0,128.1" marker-end="url(#ah)"/></g>
-</svg>
-        <div class="node n1"><i>1</i><h3 data-zh="AI 售后 agent">AI agent</h3><p data-zh="跟买家沟通，收集照片、视频和单据。">Talks to the buyer. Collects photos, video and receipts.</p></div>
-        <div class="node n2"><i>2</i><h3 data-zh="大模型审核">LLM judge</h3><p data-zh="每张照片、每条申请都过一遍，假的先扣下。">Checks every photo and claim. Holds the fakes.</p></div>
-        <div class="node n3"><i>3</i><h3 data-zh="定价模型">Pricing model</h3><p data-zh="按每个卖家真实、核实过的损失来定价。">Prices each seller from real, verified losses.</p></div>
-        <span class="flow f1" data-zh="证据">evidence</span>
-        <span class="flow f2" data-zh="审核结果 + 损失">verdicts + losses</span>
-        <span class="flow f3" data-zh="每个卖家的风险">risk per seller</span>
-        <div class="hub"><b data-zh="每多一笔理赔，<br>价格就更准一点。">Every claim<br>sharpens the price.</b><span data-zh="这份数据，保险公司手里没有。">Data no insurer has.</span></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 6 Why us: Venn -->
-  <section class="slide" id="p6">
+  <!-- 9 Plan: partner insurer, then our own -->
+  <section class="slide" id="p9">
     <div class="inner">
-      <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="为什么是我们">Why us</span></div>
-      <h2 class="fade" data-zh="假的我们来抓，<br><span class='accent'>漏网的我们来赔。</span>">We catch fakes<br><span class="accent">and insure what slips through.</span></h2>
-      <div class="venn fade">
-        <svg viewBox="0 0 760 430" aria-hidden="true">
-          <circle cx="270" cy="230" r="190" fill="#e6dccd" stroke="#8a776a" stroke-width="1.5"/>
-          <circle cx="490" cy="230" r="190" fill="#6f8f6322" stroke="#6f8f63" stroke-width="1.5"/>
-          <clipPath id="vclip"><circle cx="270" cy="230" r="190"/></clipPath>
-          <circle cx="490" cy="230" r="190" fill="#c4733a55" clip-path="url(#vclip)"/>
-          <path d="M380,75 A190,190 0 0 1 380,385 A190,190 0 0 1 380,75 Z" fill="none" stroke="#b3533e" stroke-width="2"/>
-        </svg>
-        <div class="vt vh" style="left:270px;top:0" data-zh="AI 审核">AI checks</div>
-        <div class="vt vh" style="left:490px;top:0" data-zh="保险">Insures</div>
-        <div class="vt" style="left:175px;top:180px"><b>Signifyd</b><span data-zh="查买家">the buyer</span></div>
-        <div class="vt" style="left:175px;top:270px"><b>Ravelin</b><span data-zh="查交易">the transaction</span></div>
-        <div class="vt va" style="left:380px;top:232px"><b>Akita</b><span data-zh="查照片<br>也保退款欺诈">checks the photo<br>insures refund fraud</span><small data-zh="保单筹备中">policy planned</small></div>
-        <div class="vt" style="left:590px;top:140px"><b>Armilla</b><span data-zh="AI 出错">AI mistakes</span></div>
-        <div class="vt" style="left:590px;top:230px"><b>Munich Re</b><span data-zh="AI 出错">AI mistakes</span></div>
-        <div class="vt" style="left:590px;top:320px"><b>Corgi</b><span data-zh="AI 风险">AI risks</span></div>
+      <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="我们的路线">Our plan</span></div>
+      <h2 class="fade" style="max-width:none" data-zh="先跟持牌保险公司一起做，<br><span class='accent'>再自己当保险公司。</span>">Start with a licensed insurer.<br><span class="accent">Then become one.</span></h2>
+      <div class="phs fade">
+        <div class="ph ph1"><i data-zh="起步">FIRST</i><h3 data-zh="当中介">The intermediary</h3><ul><li><small data-zh="谁扛风险">Carries the risk</small><span data-zh="持牌保险公司">A licensed insurer</span></li><li><small data-zh="我们做什么">We do</small><span data-zh="设计产品、做风控、找客户">Design the policy, control the risk, bring the customers</span></li></ul></div>
+        <div class="ph ph2"><i data-zh="下一步">NEXT</i><h3 data-zh="手里有数据">The one with the data</h3><ul><li><small data-zh="谁扛风险">Carries the risk</small><span data-zh="持牌保险公司">A licensed insurer</span></li><li><small data-zh="我们做什么">We do</small><span data-zh="用自己客户的真实损失来定价">Price from our own customers&#39; real losses</span></li></ul></div>
+        <div class="ph ph3"><i data-zh="以后">THEN</i><h3 data-zh="自己承保">The insurer</h3><ul><li><small data-zh="谁扛风险">Carries the risk</small><span data-zh="Akita，拿自己的牌照">Akita, with our own license</span></li><li><small data-zh="我们做什么">We do</small><span data-zh="核保、定价、理赔全自己来">Underwrite, price and pay claims ourselves</span></li></ul></div>
       </div>
-      <p class="foot-note fade" data-zh="在退款欺诈这件事上，我们没找到第二家两头都做的公司。各家的位置按它们官网上的介绍来标。">No company we found does both for refund fraud. Placed from each company's own pages.</p>
+      <div class="prec fade"><b data-zh="这条路有人走通过">Others took this path</b><span data-zh="<strong>Coalition</strong>（网络安全险）：2017 年做代理起步，2023 年有了自己的保险公司"><strong>Coalition</strong>, cyber: started as an agency in 2017, own insurer in 2023</span><span data-zh="<strong>Corgi</strong>（创业公司保险）：代理起步，2025 年 7 月拿到牌照"><strong>Corgi</strong>, startups: started as an agency, licensed insurer in July 2025</span></div>
+      <p class="mk-src fade" style="margin-top:14px"><span data-zh="来源：Insurance Journal、Insurance Business、SiliconANGLE、Sacra。">Sources: Insurance Journal, Insurance Business, SiliconANGLE, Sacra.</span></p>
     </div>
   </section>
 
-  <!-- 7 Business model -->
-  <section class="slide" id="p7">
-    <div class="inner split split-wide">
-      <div>
-        <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="商业模式">Business model</span></div>
-        <h2 class="fade" data-zh="<span class='nw'>付款早就有人担保了，</span><br>下一个是退款。"><span class="nw">Payments got a guarantee.</span><br>Refunds are next.</h2>
-        <div class="guar fade" style="margin-top:20px">
-          <div class="nums">
-            <div><b data-zh="3.446 亿美元">$344.6M</b><span data-zh="Riskified 2025 年的收入，做的就是付款审核和担保">Riskified revenue in 2025, for deciding and guaranteeing payments</span></div>
-            <div><b>0.22%</b><span data-zh="按审核过的交易额收，这就是一份担保的价钱">of the sales it reviewed, the price of a guarantee</span></div>
-          </div>
-        </div>
-        <ul class="flowline fade">
-          <li><span class="ic">1</span><span data-zh="卖家交一份保费。">Sellers pay one premium.</span></li>
-          <li><span class="ic">2</span><span data-zh="Akita 负责卖保单、审申请、做理赔。">Akita sells, checks and settles.</span></li>
-          <li><span class="ic">3</span><span data-zh="风险由持牌保险公司来扛。">A licensed partner carries the risk.</span></li>
-        </ul>
-      </div>
-      <div class="policy fade">
-        <div class="in">
-          <svg class="seal" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="#fbf4ea" stroke="#c4733a" stroke-width="3"/><image href="img/akita-head.png" x="16" y="14" width="88" height="88"/></svg>
-          <div class="org">AKITA</div>
-          <h3 data-zh="保险单">Policy of Insurance</h3>
-          <div class="against" data-zh="专保 AI 闯的祸">against Acts of AI</div>
-          <div class="ln"><span data-zh="被保险人">The insured</span><i></i><b data-zh="你的店铺">Your store</b></div>
-          <div class="ln"><span data-zh="保险责任">The peril</span><i></i><b data-zh="拿 AI 伪造的证据来要的退款">A refund claim backed by AI-made evidence</b></div>
-          <div class="ln"><span data-zh="保险金额">Sum insured</span><i></i><b data-zh="你已经退出去的钱">The refund you paid</b></div>
-          <div class="signrow"><span class="stamp" data-zh="样本">SPECIMEN</span>
-          <svg class="sig" viewBox="0 0 120 30" aria-hidden="true"><path d="M4 22 C30 12 60 10 92 14 C104 16 110 22 102 25 C94 28 92 18 104 14 C110 12 114 12 116 13" stroke="#b3533e" stroke-width="2.2" fill="none" stroke-linecap="round"/></svg></div>
-          <div class="foot">
-            <div><b data-zh="承保方">Underwriter</b><span data-zh="持牌保险公司，待公布">Licensed partner, to be named</span></div>
-            <div><b data-zh="理赔员">Adjuster</b><span data-zh="Akita，每笔申请都在退款前审">Akita, on every claim, before the refund</span></div>
-          </div>
-          <div class="no" data-zh="保单号 AKT 000 001">No. AKT 000 001</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 8 Vision -->
-  <section class="slide" id="p8">
+  <!-- 10 Vision -->
+  <section class="slide" id="p10">
     <div class="inner">
       <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="愿景">The vision</span></div>
-      <h2 class="fade" data-zh="今天，一个带保险的 agent。<br><span class='accent'>明天，一整个库。</span>">One insured agent today.<br><span class="accent">A library of them tomorrow.</span></h2>
+      <h2 class="fade" style="max-width:none" data-zh="先保 AI 假退款，<br><span class='accent'>再保 AI 闯的每一种祸。</span>">First, fake refund claims.<br><span class="accent">Then every act of AI.</span></h2>
       <div class="runway fade">
         <div class="rw-hero">
-          <span class="rw-tag" data-zh="已上线">LIVE TODAY</span>
-          <h3 data-zh="出口商<br>售后">Exporters'<br>after-sales</h3>
-          <p data-zh="每笔钱退出去之前，先把申请查一遍。">Checks every claim before the refund.</p>
-          <div class="rw-stats"><div><b>64</b><span data-zh="笔申请已审">claims checked</span></div><div><b>5</b><span data-zh="笔假申请被抓">fakes caught</span></div><div><b>$2,643</b><span data-zh="最大一笔假单">largest fake</span></div></div>
+          <span class="rw-tag" data-zh="第一个险种">FIRST POLICY</span>
+          <h3 data-zh="AI 伪造的<br>退款申请">AI-faked<br>refund claims</h3>
+          <p data-zh="从家具出口商做起，再到所有会收到售后申请的传统企业。">Starting with furniture exporters, then every traditional business that handles refunds.</p>
+          <div class="rw-stats two2"><div><b data-zh="已上线">Live</b><span data-zh="保单自带的 agent">the built-in agent</span></div><div><b data-zh="筹备中">In setup</b><span data-zh="保单">the policy</span></div></div>
         </div>
         <div class="rw-arrow">&rarr;</div>
         <div class="rw-next">
-          <div class="rw-cap" data-zh="技能库路线图 · 下一步走进更多传统行业">Skill library roadmap</div>
+          <div class="rw-cap" data-zh="以后的险种">Policies to come</div>
           <div class="rw-cards">
-            <div class="rw-card" style="height:62%"><i data-zh="财务">Finance</i><b data-zh="发票和付款核对">Invoice &amp; payment checks</b></div>
-            <div class="rw-card" style="height:74%"><i data-zh="供应链">Supply chain</i><b data-zh="供应商质量检查">Supplier quality checks</b></div>
-            <div class="rw-card" style="height:87%"><i data-zh="物流">Logistics</i><b data-zh="货损理赔">Freight damage claims</b></div>
-            <div class="rw-card last" style="height:100%"><i data-zh="任何团队">Any team</i><b data-zh="定制带保险的 agent">Customized insured agent</b></div>
+            <div class="rw-card" style="height:62%"><i data-zh="财务">Finance</i><b data-zh="假发票<br>假收据">Fake invoices &amp; receipts</b></div>
+            <div class="rw-card" style="height:74%"><i data-zh="物流">Logistics</i><b data-zh="假货损索赔">Fake freight damage</b></div>
+            <div class="rw-card" style="height:87%"><i data-zh="付款">Payments</i><b data-zh="AI 换脸<br>变声诈骗">Deepfake voice &amp; video</b></div>
+            <div class="rw-card last" style="height:100%"><i data-zh="任何传统企业">Any business</i><b data-zh="AI 闯的<br>各种祸">Every act of AI</b></div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 9 Team -->
-  <section class="slide" id="p9">
+  <!-- 11 Team -->
+  <section class="slide" id="p11">
     <div class="inner">
       <div class="label fade"><svg fill="currentColor"><use href="#paw"/></svg><span data-zh="团队">Team</span></div>
       <h2 class="fade" data-zh="一个精算师，两个工程师">The actuary and the engineers</h2>
@@ -683,34 +761,34 @@
               <li><span class="ico" data-logo="penn"><img src="img/logo-penn.png" alt="University of Pennsylvania"></span><span data-zh="宾夕法尼亚大学电子工程硕士（GPA 4.0）">M.S.E. Electrical Engineering, University of Pennsylvania (4.0 GPA)</span></li>
               <li><span class="ico" data-logo="tiktok"><svg viewBox="0 0 24 24" role="img" aria-label="TikTok"><circle cx="12" cy="12" r="12" fill="#000"/><path transform="translate(4.6499999999999995 4.35) scale(.58)" fill="#25F4EE" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/><path transform="translate(5.55 5.25) scale(.58)" fill="#FE2C55" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/><path transform="translate(5.1 4.8) scale(.58)" fill="#fff" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></span><span data-zh="在字节跳动给 TikTok 广告主做规则驱动的 Agent">Rule-based Agent for TikTok Advertisers, ByteDance</span></li>
               <li><span class="ico"><svg viewBox="0 0 24 24" fill="#E31937"><path d="M12 5.362l2.475-3.026s4.245.09 8.471 2.054c-1.082 1.636-3.231 2.438-3.231 2.438-.146-1.439-1.154-1.79-4.354-1.79L12 24 8.619 5.034c-3.18 0-4.188.354-4.335 1.792 0 0-2.146-.795-3.229-2.43C5.28 2.431 9.525 2.34 9.525 2.34L12 5.362l-.004.002H12v-.002zm0-3.899c3.415-.03 7.326.528 11.328 2.28.535-.968.672-1.395.672-1.395C19.625.612 15.528.015 12 0 8.472.015 4.375.61 0 2.349c0 0 .195.525.672 1.396C4.674 1.989 8.585 1.435 12 1.46v.003z"/></svg></span><span data-zh="在特斯拉做软件开发">Software engineering, Tesla</span></li>
-              <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></span><span data-zh="做过 AI agent 工作流、开发者工具和计算机视觉，现在负责搭 Akita 的 AI 理赔员">AI agent workflows, developer tools and computer vision. Now builds the Akita adjuster</span></li>
+              <li><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8z"/></svg></span><span data-zh="做过 AI agent 工作流、开发者工具和计算机视觉，现在负责搭 Akita 的 agent">AI agent workflows, developer tools and computer vision. Now builds the Akita agent</span></li>
           </ul>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 10 Closing -->
-  <section class="slide closing" id="p10">
+  <!-- 12 Closing -->
+  <section class="slide closing" id="p12">
     <div class="inner">
       <img class="dog fade" src="img/akita-sit.webp" data-zh-alt="一只坐着的秋田犬" alt="An Akita dog sitting">
       <h2 class="fade" data-zh="大家都在做 AGI。<br><span class='accent'>我们也是。</span>">Everyone is building AGI.<br><span class="accent">So are we.</span></h2>
-      <p class="lead fade" data-zh="只不过我们的 AGI 是 Agent Generative Insurance：给生成式 AI 时代的一份保险。">Agent Generative Insurance: cover for the generative age.</p>
-      <p class="lead fade" style="margin-top:14px;font-size:var(--fs-s)" data-zh="秋田犬出了名的忠诚，会看家。<br>我们想替卖家做的，就是这件事。">Akita dogs are known for loyalty and for guarding their home.<br>That's the job we want to do for our sellers.</p>
+      <p class="lead fade" data-zh="Agent-Guarded Insurance，有 agent 看家的保险。">Agent-Guarded Insurance: every policy has a guard built in.</p>
+      <p class="lead fade" style="margin-top:14px;font-size:var(--fs-s)" data-zh="秋田犬出了名的忠诚，会看家。<br>我们想替传统企业做的，就是这件事。">Akita dogs are known for loyalty and for guarding their home.<br>That's the job we want to do for traditional businesses.</p>
       <p class="sign fade" data-zh="Akita · 纽约">Akita · New York</p>
     </div>
   </section>
 
 </main>
 
-<div class="page" id="page">1 / 10</div>
+<div class="page" id="page">1 / 12</div>
 
 <script>
   // Language switch: English is in the HTML, Chinese sits in data-zh / data-zh-alt.
   // 语言切换：英文写在 HTML 里，中文放在 data-zh / data-zh-alt 属性里。
   const I18N = {
     en: { title: document.title, desc: document.querySelector('meta[name=description]').content },
-    zh: { title: 'Akita · AI 闯的祸，我们来保', desc: 'Akita 给网店卖家保假退款：每笔退款前，AI 理赔员先把申请查一遍；漏过去的，保单来赔。' }
+    zh: { title: 'Akita · AI 闯的祸，我们来保', desc: 'Akita 在做 AI 原生保险，专保传统企业被人拿 AI 造假、攻击造成的损失。保单自带 agent，先把假的拦下来。' }
   };
   function setLang(lang) {
     if (lang !== 'zh') lang = 'en';
